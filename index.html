@@ -35,12 +35,43 @@
         scroll-behavior: smooth;
       }
       body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Archivo", sans-serif;
-        -webkit-font-smoothing: antialiased;
-      }
+  margin: 0;
+  color: var(--ink);
+  font-family: "Archivo", sans-serif;
+  -webkit-font-smoothing: antialiased;
+
+  background-color: #090909;
+
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,.04) 0 2px, transparent 2px),
+    radial-gradient(circle at 80% 60%, rgba(255,255,255,.03) 0 3px, transparent 3px),
+    linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(255,255,255,.02) 18%,
+      transparent 30%,
+      rgba(255,255,255,.035) 48%,
+      transparent 62%,
+      rgba(255,255,255,.025) 80%,
+      transparent 100%
+    ),
+    linear-gradient(
+      -60deg,
+      transparent 0%,
+      rgba(255,255,255,.03) 22%,
+      transparent 40%,
+      rgba(255,255,255,.04) 65%,
+      transparent 100%
+    );
+
+  background-size:
+      500px 500px,
+      650px 650px,
+      900px 900px,
+      1200px 1200px;
+
+  background-attachment: fixed;
+}
       .serif {
         font-family: "Fraunces", serif;
       }
